@@ -26,3 +26,4 @@ Predict the class label of the test data using the classifier trained.
 
 ### References
 https://www.mdpi.com/1424-8220/9/8/6312
+https://www.eng.auburn.edu/~wilambm/pap/2013/advantage%20analysis%20od%20sigmoid%20based%20of%20RBF%20networks.pdf
