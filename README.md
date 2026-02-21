@@ -1,10 +1,6 @@
 # EE7207 Assignment 1
 
 > **Deadline:** 28 Feb 2026
->
-> Please submit your work (pdf file, do not compress) to the following folder:
-> `Assignments\Submission Portal of EE7207 Assignment 1`
-
 ---
 
 ## Question
